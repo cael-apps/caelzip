@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "code": "pt-PT",
+    "name": "Portuguese (Portugal)",
+    "nativeName": "Português (Portugal)",
+    "dir": "ltr",
+    "fallback": "pt-BR"
+  },
+  "strings": {
+    "caelzip.menu.file": "Ficheiro",
+    "caelzip.menu.file_aria": "Menu Ficheiro",
+    "caelzip.menu.view": "Ver",
+    "caelzip.menu.view_aria": "Menu Ver",
+    "caelzip.menu.fullscreen": "Alternar ecrã inteiro",
+    "caelzip.find.filter_files": "Apenas ficheiros",
+    "caelzip.create.add_files": "Adicionar ficheiros…",
+    "caelzip.create.output_file": "Ficheiro de saída",
+    "caelzip.create.output_placeholder": "Escolha o caminho do ficheiro de saída…",
+    "caelzip.create.no_sources": "Ainda não foram adicionados ficheiros ou pastas.",
+    "caelzip.create.missing_inputs": "Selecione pelo menos uma origem e um ficheiro de saída.",
+    "caelzip.report.extracted_files": "Ficheiros extraídos"
+  }
+}

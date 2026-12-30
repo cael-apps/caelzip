@@ -1,0 +1,15 @@
+{
+  "_meta": {
+    "code": "fr-CA",
+    "name": "French (Canada)",
+    "nativeName": "Français (Canada)",
+    "dir": "ltr",
+    "fallback": "fr-FR"
+  },
+  "strings": {
+    "caelzip.create.add_folders": "Ajouter des dossiers…",
+    "caelzip.create.browse": "Parcourir…",
+    "caelzip.report.folders": "Dossiers",
+    "caelzip.find.filter_dirs": "Dossiers seulement"
+  }
+}

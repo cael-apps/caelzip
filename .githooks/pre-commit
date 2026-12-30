@@ -1,0 +1,40 @@
+#!/usr/bin/env sh
+set -eu
+
+echo "[pre-commit] Checking Rust formatting..."
+cargo fmt --all -- --check
+
+echo "[pre-commit] Checking staged diff for local paths, private IPs, or private hostnames..."
+pattern_file="scripts/ci/privacy-patterns.txt"
+if [ ! -f "$pattern_file" ]; then
+  echo "ERROR: Missing shared privacy pattern file: $pattern_file" >&2
+  exit 1
+fi
+added_lines=$(git diff --cached --diff-filter=ACM -U0 -- . ':!.githooks/*' ':!scripts/setup-local.ps1' ':!scripts/ci/privacy-patterns.txt' | grep '^+' | grep -v '^+++' | sed 's/^+//' || true)
+if [ -n "$added_lines" ]; then
+  tmp_pat=$(mktemp)
+  trap 'rm -f "$tmp_pat"' EXIT HUP INT TERM
+  grep -Ev '^[[:space:]]*(#|$)' "$pattern_file" > "$tmp_pat"
+  if printf '%s\n' "$added_lines" | grep -qiE -f "$tmp_pat"; then
+    echo "ERROR: Staged diff appears to contain a local user path, private IP, or private hostname." >&2
+    exit 1
+  fi
+  rm -f "$tmp_pat"
+  trap - EXIT HUP INT TERM
+fi
+
+biome_targets=""
+for f in assets/app.js assets/app.css ui-test/mock.js; do
+  if [ -f "$f" ]; then
+    biome_targets="$biome_targets $f"
+  fi
+done
+if [ -n "$biome_targets" ]; then
+  if command -v biome >/dev/null 2>&1; then
+    echo "[pre-commit] Running Biome lint..."
+    # shellcheck disable=SC2086
+    biome lint $biome_targets
+  else
+    echo "[pre-commit] Note: 'biome' not found on PATH; skipping JS/CSS lint."
+  fi
+fi

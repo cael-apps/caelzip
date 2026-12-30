@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "code": "de-CH",
+    "name": "German (Switzerland)",
+    "nativeName": "Deutsch (Schweiz)",
+    "dir": "ltr",
+    "fallback": "de-DE"
+  },
+  "strings": {
+    "caelzip.col.size": "Grösse",
+    "caelzip.sidebar.archive_size": "Archivgrösse",
+    "caelzip.safety.expanded_size": "Entpackte Grösse",
+    "caelzip.safety.dup_label": "Behandlung von Duplikaten / Gross-Kleinschreibungs-Kollisionen:",
+    "caelzip.diff.col_left_size": "Grösse links",
+    "caelzip.diff.col_right_size": "Grösse rechts",
+    "caelzip.report.source_size": "Quellgrösse",
+    "caelzip.prefs.sim_sort_desc": "Solide .tar.zst- und .7z-Einträge nach Typ, Erweiterung und Grössenklasse ordnen.",
+    "caelzip.prefs.dup_policy": "Richtlinie für Duplikate / Gross-Kleinschreibungs-Kollisionen"
+  }
+}

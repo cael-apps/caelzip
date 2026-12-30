@@ -1,0 +1,14 @@
+{
+  "_meta": {
+    "code": "es-419",
+    "name": "Spanish (Latin America)",
+    "nativeName": "Español (Latinoamérica)",
+    "dir": "ltr",
+    "fallback": "es-ES"
+  },
+  "strings": {
+    "caelzip.create.output_placeholder": "Elija la ruta del archivo de salida…",
+    "caelzip.create.missing_inputs": "Seleccione al menos un origen y un archivo de salida.",
+    "caelzip.preview.empty": "Seleccione un archivo para previsualizarlo en memoria sin extraerlo al disco."
+  }
+}

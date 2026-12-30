@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  schedule:
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    uses: cael-apps/.github/.github/workflows/rust-desktop-ci.yml@v1
+    with:
+      biome_targets: "assets/app.js assets/app.css ui-test/mock.js"
+      locales_dir: "locales"
+      strict_locales: false
+      generate_fixtures: false
+      winget_validate: false

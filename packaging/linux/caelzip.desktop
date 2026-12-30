@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=CaelZip
+GenericName=Desktop Utility
+Comment=Security-first offline compressed archive manager with smart standard-format compression
+Exec=/usr/bin/caelzip %f
+Icon=caelzip
+Terminal=false
+Categories=Utility;
+StartupNotify=true

@@ -1,0 +1,27 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag (e.g. v0.1.0) when triggered manually"
+        required: false
+        default: "v0.1.0"
+
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+
+jobs:
+  release:
+    uses: cael-apps/.github/.github/workflows/rust-desktop-release.yml@v1
+    with:
+      binary_name: caelzip
+      display_name: CaelZip
+      tag: ${{ inputs.tag }}
+      generate_fixtures: false
+    secrets: inherit
