@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-29
+
 ### Added
 - Initial **CaelZip** `v0.1.0` MVP scaffolded from `cael-apps/cael-app-template` (`cael-kit v0.10.0`).
 - Read/write support for standard archive formats: `.zip`, `.7z`, `.tar`, `.tar.gz`/`.tgz`, `.tar.zst`/`.tzst`, `.tar.bz2`/`.tbz2`, and `.tar.xz`/`.txz`. Read-only `.rar` is explicitly deferred pending an open-source license audit (no proprietary `unrar` bundled).
