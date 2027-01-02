@@ -7,9 +7,9 @@ repository = "https://github.com/cael-apps/caelzip"
 description = "Security-first offline compressed archive manager with smart standard-format compression"
 
 [dependencies]
-cael-core = { git = "https://github.com/cael-apps/cael-kit", tag = "v0.10.0" }
-cael-shell = { git = "https://github.com/cael-apps/cael-kit", tag = "v0.10.0" }
-cael-ui = { git = "https://github.com/cael-apps/cael-kit", tag = "v0.10.0" }
+cael-core = { git = "https://github.com/cael-apps/cael-kit", tag = "v0.11.0" }
+cael-shell = { git = "https://github.com/cael-apps/cael-kit", tag = "v0.11.0" }
+cael-ui = { git = "https://github.com/cael-apps/cael-kit", tag = "v0.11.0" }
 tao = "0.38"
 wry = "0.58"
 serde = { version = "1", features = ["derive"] }
